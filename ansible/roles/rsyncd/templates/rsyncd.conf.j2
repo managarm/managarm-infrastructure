@@ -12,6 +12,7 @@ uid = {{ rsyncd_uid }}
 gid = {{ rsyncd_gid }}
 {% if rsyncd_haproxy_protocol %}
 proxy protocol = true
+proxy protocol hosts = 127.0.0.1, ::1
 {% endif %}
 secrets file = /etc/rsyncd.secrets
 motd file = /etc/rsyncd.motd
