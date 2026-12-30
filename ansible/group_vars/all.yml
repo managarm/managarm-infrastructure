@@ -2,4 +2,6 @@
 # where to install xbstrap and xbbs
 xbbs_virtualenv: "/var/lib/xbbs/xbbs_virtualenv"
 
+wg_mtu: '{{ 1450 - 80 }}'
+
 # vim: sw=2 et :
