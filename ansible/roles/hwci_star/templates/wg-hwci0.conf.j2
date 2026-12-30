@@ -3,6 +3,7 @@ Address = {{ hwci_ip }}
 PrivateKey = {{ lookup('file', 'secrets/hwci_net/' + inventory_hostname) }}
 {% if hwci_router == inventory_hostname %}
 ListenPort = 51821
+MTU = 1280
 {% for peer in groups['hwci_net'] if peer != inventory_hostname %}
 
 [Peer]
